@@ -1,0 +1,59 @@
+{
+  "experiment": "core",
+  "model": "tf1",
+  "horizon": 1,
+  "seed": 123,
+  "max_epochs": 150,
+  "patience": 30,
+  "deterministic": true,
+  "recipe": {
+    "BATCH_SIZE": 64,
+    "LR": 0.0005,
+    "WEIGHT_DECAY": 0.005,
+    "LABEL_SMOOTH": 0.1,
+    "MAX_EPOCHS": 150,
+    "PATIENCE": 30,
+    "MAX_CW": 2.0,
+    "WARMUP": 5
+  },
+  "config_hash": "1ada3eef878224426ae2b2386941985541a7517614a256a5f93b500340099c49",
+  "device": "cuda",
+  "data_meta": {
+    "h": 1,
+    "n_samples": {
+      "train": 155480,
+      "val": 33496,
+      "test": 33496
+    },
+    "n_embargoed": {
+      "train": 0,
+      "val": 0
+    },
+    "class_counts": {
+      "train": [
+        129203,
+        17003,
+        7592,
+        1682
+      ],
+      "val": [
+        26791,
+        3798,
+        2382,
+        525
+      ],
+      "test": [
+        28342,
+        3087,
+        1575,
+        492
+      ]
+    },
+    "rule": "H0 per-cell 70/15/15 + Rule F embargo (train tgt <= first val tgt - h; val tgt <= first test tgt - h)",
+    "npz": "C_h1.npz",
+    "npz_sha256": "1d4f296562e34f97f966c1a0cc94d00b47bb68c6250ae6cddcc6472361149ad1",
+    "keys": "C_h1_keys.parquet",
+    "keys_sha256": "40dfb3633d2da3f82c7f7eb6d804477a3de92268419c502ecb6313d8d539912e",
+    "spei_6_nc_sha256": "d43f9ad3b7d2e06bb09a640c997800aaf512c92b5625b87f1fb1361c757ffe82"
+  }
+}

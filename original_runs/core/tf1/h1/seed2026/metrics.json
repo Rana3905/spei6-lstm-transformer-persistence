@@ -1,0 +1,212 @@
+{
+  "Accuracy": 0.8427274898495343,
+  "Macro F1": 0.56300042344759,
+  "MAE": 0.17175185096727968,
+  "RMSE": 0.44993564277208886,
+  "confusion_matrix": [
+    [
+      25572,
+      2568,
+      181,
+      21
+    ],
+    [
+      773,
+      1824,
+      436,
+      54
+    ],
+    [
+      101,
+      698,
+      607,
+      169
+    ],
+    [
+      8,
+      91,
+      168,
+      225
+    ]
+  ],
+  "per_class": {
+    "None": {
+      "precision": 0.9666591063733273,
+      "recall": 0.9022651894714558,
+      "f1": 0.9333527994744142,
+      "support": 28342
+    },
+    "Mild": {
+      "precision": 0.3520555877243775,
+      "recall": 0.5908649173955296,
+      "f1": 0.4412191582002903,
+      "support": 3087
+    },
+    "Moderate": {
+      "precision": 0.4360632183908046,
+      "recall": 0.3853968253968254,
+      "f1": 0.4091675092686215,
+      "support": 1575
+    },
+    "Severe+": {
+      "precision": 0.47974413646055436,
+      "recall": 0.4573170731707317,
+      "f1": 0.46826222684703434,
+      "support": 492
+    }
+  },
+  "Moderate Recall": 0.3853968253968254,
+  "Moderate Precision": 0.4360632183908046,
+  "Severe+ Recall": 0.4573170731707317,
+  "Severe+ Precision": 0.47974413646055436,
+  "Severe+ False Negative Rate": 0.5426829268292683,
+  "n_severe": 492,
+  "severe_recall": 0.4573170731707317,
+  "severe_missed_as_None": 8,
+  "severe_missed_as_Mild": 91,
+  "severe_missed_as_Moderate": 168,
+  "severe_missed_total": 267,
+  "transition": {
+    "n": 4629,
+    "share": 0.1381956054454263,
+    "Accuracy": 0.16439835817671203,
+    "Macro F1": 0.09796003694653134,
+    "confusion_matrix": [
+      [
+        46,
+        1300,
+        181,
+        21
+      ],
+      [
+        766,
+        676,
+        411,
+        54
+      ],
+      [
+        101,
+        614,
+        34,
+        161
+      ],
+      [
+        8,
+        91,
+        160,
+        5
+      ]
+    ],
+    "n_severe": 264,
+    "severe_recall": 0.01893939393939394,
+    "severe_missed_as_None": 8,
+    "severe_missed_as_Mild": 91,
+    "severe_missed_as_Moderate": 160,
+    "severe_missed_total": 259
+  },
+  "per_year": {
+    "2012": {
+      "n": 3,
+      "Accuracy": 0.3333333333333333,
+      "Macro F1": 0.25,
+      "n_severe": 0,
+      "severe_recall": NaN,
+      "severe_missed_as_None": 0,
+      "severe_missed_as_Mild": 0,
+      "severe_missed_as_Moderate": 0,
+      "severe_missed_total": 0
+    },
+    "2013": {
+      "n": 3514,
+      "Accuracy": 0.8693796243597041,
+      "Macro F1": 0.5167909106012464,
+      "n_severe": 24,
+      "severe_recall": 0.2916666666666667,
+      "severe_missed_as_None": 0,
+      "severe_missed_as_Mild": 8,
+      "severe_missed_as_Moderate": 9,
+      "severe_missed_total": 17
+    },
+    "2014": {
+      "n": 5985,
+      "Accuracy": 0.6875522138680034,
+      "Macro F1": 0.550732408483043,
+      "n_severe": 277,
+      "severe_recall": 0.4620938628158845,
+      "severe_missed_as_None": 3,
+      "severe_missed_as_Mild": 53,
+      "severe_missed_as_Moderate": 93,
+      "severe_missed_total": 149
+    },
+    "2015": {
+      "n": 5994,
+      "Accuracy": 0.8970637303970638,
+      "Macro F1": 0.4251662833453943,
+      "n_severe": 14,
+      "severe_recall": 0.07142857142857142,
+      "severe_missed_as_None": 0,
+      "severe_missed_as_Mild": 7,
+      "severe_missed_as_Moderate": 6,
+      "severe_missed_total": 13
+    },
+    "2016": {
+      "n": 6000,
+      "Accuracy": 0.966,
+      "Macro F1": 0.4967778631938217,
+      "n_severe": 13,
+      "severe_recall": 0.3076923076923077,
+      "severe_missed_as_None": 3,
+      "severe_missed_as_Mild": 2,
+      "severe_missed_as_Moderate": 4,
+      "severe_missed_total": 9
+    },
+    "2017": {
+      "n": 6000,
+      "Accuracy": 0.8248333333333333,
+      "Macro F1": 0.5414834877009098,
+      "n_severe": 79,
+      "severe_recall": 0.45569620253164556,
+      "severe_missed_as_None": 2,
+      "severe_missed_as_Mild": 16,
+      "severe_missed_as_Moderate": 25,
+      "severe_missed_total": 43
+    },
+    "2018": {
+      "n": 6000,
+      "Accuracy": 0.8225,
+      "Macro F1": 0.608823851831505,
+      "n_severe": 85,
+      "severe_recall": 0.5764705882352941,
+      "severe_missed_as_None": 0,
+      "severe_missed_as_Mild": 5,
+      "severe_missed_as_Moderate": 31,
+      "severe_missed_total": 36
+    }
+  },
+  "excluding_barren_mask": {
+    "n": 27802,
+    "n_cells": 415,
+    "Accuracy": 0.8383209841018632,
+    "Macro F1": 0.5605865830826682,
+    "n_severe": 414,
+    "severe_recall": 0.4396135265700483,
+    "severe_missed_as_None": 5,
+    "severe_missed_as_Mild": 76,
+    "severe_missed_as_Moderate": 151,
+    "severe_missed_total": 232
+  },
+  "model": "tf1",
+  "h": 1,
+  "seed": 2026,
+  "epochs_run": 41,
+  "best_epoch": 11,
+  "best_val_macro_f1": 0.5182548509291762,
+  "parameters": {
+    "total": 14020,
+    "trainable": 14020,
+    "zero_gradient_by_construction": 0,
+    "effective": 14020
+  },
+  "runtime_seconds": 702.7061896324158,
+  "peak_gpu_memory_mb": 77.27001953125
+}

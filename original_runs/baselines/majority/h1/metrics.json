@@ -1,0 +1,201 @@
+{
+  "Accuracy": 0.8461308812992596,
+  "Macro F1": 0.22916329764869497,
+  "MAE": 0.23026630045378552,
+  "RMSE": 0.6422128198245335,
+  "confusion_matrix": [
+    [
+      28342,
+      0,
+      0,
+      0
+    ],
+    [
+      3087,
+      0,
+      0,
+      0
+    ],
+    [
+      1575,
+      0,
+      0,
+      0
+    ],
+    [
+      492,
+      0,
+      0,
+      0
+    ]
+  ],
+  "per_class": {
+    "None": {
+      "precision": 0.8461308812992596,
+      "recall": 1.0,
+      "f1": 0.9166531905947799,
+      "support": 28342
+    },
+    "Mild": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 3087
+    },
+    "Moderate": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1575
+    },
+    "Severe+": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 492
+    }
+  },
+  "Moderate Recall": 0.0,
+  "Moderate Precision": 0.0,
+  "Severe+ Recall": 0.0,
+  "Severe+ Precision": 0.0,
+  "Severe+ False Negative Rate": 1.0,
+  "n_severe": 492,
+  "severe_recall": 0.0,
+  "severe_missed_as_None": 492,
+  "severe_missed_as_Mild": 0,
+  "severe_missed_as_Moderate": 0,
+  "severe_missed_total": 492,
+  "transition": {
+    "n": 4629,
+    "share": 0.1381956054454263,
+    "Accuracy": 0.33441348023331174,
+    "Macro F1": 0.1253035454103934,
+    "confusion_matrix": [
+      [
+        1548,
+        0,
+        0,
+        0
+      ],
+      [
+        1907,
+        0,
+        0,
+        0
+      ],
+      [
+        910,
+        0,
+        0,
+        0
+      ],
+      [
+        264,
+        0,
+        0,
+        0
+      ]
+    ],
+    "n_severe": 264,
+    "severe_recall": 0.0,
+    "severe_missed_as_None": 264,
+    "severe_missed_as_Mild": 0,
+    "severe_missed_as_Moderate": 0,
+    "severe_missed_total": 264
+  },
+  "per_year": {
+    "2012": {
+      "n": 3,
+      "Accuracy": 0.3333333333333333,
+      "Macro F1": 0.25,
+      "n_severe": 0,
+      "severe_recall": NaN,
+      "severe_missed_as_None": 0,
+      "severe_missed_as_Mild": 0,
+      "severe_missed_as_Moderate": 0,
+      "severe_missed_total": 0
+    },
+    "2013": {
+      "n": 3514,
+      "Accuracy": 0.8975526465566306,
+      "Macro F1": 0.236502699460108,
+      "n_severe": 24,
+      "severe_recall": 0.0,
+      "severe_missed_as_None": 24,
+      "severe_missed_as_Mild": 0,
+      "severe_missed_as_Moderate": 0,
+      "severe_missed_total": 24
+    },
+    "2014": {
+      "n": 5985,
+      "Accuracy": 0.6340852130325815,
+      "Macro F1": 0.19401840490797545,
+      "n_severe": 277,
+      "severe_recall": 0.0,
+      "severe_missed_as_None": 277,
+      "severe_missed_as_Mild": 0,
+      "severe_missed_as_Moderate": 0,
+      "severe_missed_total": 277
+    },
+    "2015": {
+      "n": 5994,
+      "Accuracy": 0.9300967634300967,
+      "Macro F1": 0.24094563056443946,
+      "n_severe": 14,
+      "severe_recall": 0.0,
+      "severe_missed_as_None": 14,
+      "severe_missed_as_Mild": 0,
+      "severe_missed_as_Moderate": 0,
+      "severe_missed_total": 14
+    },
+    "2016": {
+      "n": 6000,
+      "Accuracy": 0.978,
+      "Macro F1": 0.24721941354903942,
+      "n_severe": 13,
+      "severe_recall": 0.0,
+      "severe_missed_as_None": 13,
+      "severe_missed_as_Mild": 0,
+      "severe_missed_as_Moderate": 0,
+      "severe_missed_total": 13
+    },
+    "2017": {
+      "n": 6000,
+      "Accuracy": 0.8401666666666666,
+      "Macro F1": 0.22828548138755547,
+      "n_severe": 79,
+      "severe_recall": 0.0,
+      "severe_missed_as_None": 79,
+      "severe_missed_as_Mild": 0,
+      "severe_missed_as_Moderate": 0,
+      "severe_missed_total": 79
+    },
+    "2018": {
+      "n": 6000,
+      "Accuracy": 0.818,
+      "Macro F1": 0.22497249724972498,
+      "n_severe": 85,
+      "severe_recall": 0.0,
+      "severe_missed_as_None": 85,
+      "severe_missed_as_Mild": 0,
+      "severe_missed_as_Moderate": 0,
+      "severe_missed_total": 85
+    }
+  },
+  "excluding_barren_mask": {
+    "n": 27802,
+    "n_cells": 415,
+    "Accuracy": 0.8378174232069635,
+    "Macro F1": 0.22793815441824053,
+    "n_severe": 414,
+    "severe_recall": 0.0,
+    "severe_missed_as_None": 414,
+    "severe_missed_as_Mild": 0,
+    "severe_missed_as_Moderate": 0,
+    "severe_missed_total": 414
+  },
+  "model": "majority",
+  "h": 1,
+  "majority_class": 0
+}
